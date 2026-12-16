@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://goone-inc.co.jp/sitemap.xml
